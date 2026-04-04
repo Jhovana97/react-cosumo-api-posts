@@ -10,4 +10,4 @@ export async function getData() {
     console.log(data);
 
     return data;
-}
+} 

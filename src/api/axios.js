@@ -11,4 +11,4 @@ export async function getDataAxios() {
     } catch (error) {
         throw new Error('Error al llamar la api');
     }
-}
+} 
